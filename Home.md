@@ -2,15 +2,11 @@ Welcome to the Nexus wiki!
 
 In here you can find even more detailed documentation about CRTL Nexus.
 
-# Nexus API Documentation
-
 ## Table of Contents
 1. [Introduction](#introduction)
-2. [Authentication](#authentication)
-3. [Blog Posts](#blog-posts)
-4. [Comments](#comments)
-5. [File Management](#file-management)
-6. [Photo Management](#photo-management)
+2. [Deployment](https://github.com/CRTL-Prototype-Studios/Nexus/wiki/Deployment)
+3. [Authentication](https://github.com/CRTL-Prototype-Studios/Nexus/wiki/Authentication)
+4. [API Endpoints](https://github.com/CRTL-Prototype-Studios/Nexus/wiki/API-Endpoints)
 
 ## Introduction
 
