@@ -1,5 +1,7 @@
 ## Blog Posts
 
+Nexus provides an endpoint for your site's blog posts.
+
 ### Create a Blog Post
 - **POST** `/blog`
 - **Body**:
@@ -41,6 +43,8 @@
 
 ## Comments
 
+Nexus provides an endpoint for comments, as well as full implementation of a comment system for the backend.
+
 ### Add a Comment
 - **POST** `/comments`
 - **Body**:
@@ -74,6 +78,8 @@
 - **Response**: Returns a success message
 
 ## File Management
+
+Nexus provides a File Management System-like backend that is heavily inspired by StrapiCMS v4's Media Library. That being said, the RESTful API endpoints aren't alike.
 
 ### Upload a File
 - **POST** `/files`
@@ -121,6 +127,8 @@
 - **Response**: Returns the created directory object
 
 ## Photo Management
+
+Nexus provides a unique endpoint and type for managing photos that can be used for albums.
 
 ### Create a Photo
 - **POST** `/photos`
