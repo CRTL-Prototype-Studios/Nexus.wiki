@@ -1,3 +1,13 @@
+# Table of Contents
+1. [Authentication](#authentication)
+2. [Rate Limiting](#rate-limiting)
+3. [Blog Posts](#blog-posts)
+4. [Comments](#comments)
+5. [File Management](#file-management)
+6. [Photo Management](#photo-management)
+7. [Albums](#albums)
+8. [Error Handling](#error-handling)
+
 ## Authentication
 
 Nexus now supports user authentication using JSON Web Tokens (JWT).
